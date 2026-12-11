@@ -13,11 +13,11 @@ permissions:
 env:
   CLOUDSMITH_SERVICE: gh-actions-gvq7 # The slug/id for the Cloudsmith Service Account
   CLOUDSMITH_WORKSPACE: cooke-industries # The slug/id for the Cloudsmith workspace
-  CLOUDSMITH_REPOSITORY: npm-app-prod # The slug/id for the Cloudsmith Repository
+  CLOUDSMITH_REPOSITORY: npm-app-dev # The slug/id for the Cloudsmith Repository
 
 jobs:
   build-publish:
-    runs-on: ubuntu-latest
+    runs-on: depot-ubuntu-24.04
     steps:
     - uses: actions/checkout@v4
 
